@@ -107,6 +107,8 @@ http://192.168.216.88:8899/4g/UnyixzLPyFFocqnxQgzL9-65PrGaHSDR/ctv
 http://192.168.216.88:8899/4g/UnyixzLPyFFocqnxQgzL9-65PrGaHSDR/tvbs
 #EXTINF:-1 group-title="台湾",客家電視台 (4GTV 720P)
 http://192.168.216.88:8899/4g/UnyixzLPyFFocqnxQgzL9-65PrGaHSDR/hakka
+#EXTINF:-1 group-title="台湾",客家電視台 (720P)
+https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 group-title="台湾",大愛電視 (4GTV 720P)
 http://192.168.216.88:8899/4g/UnyixzLPyFFocqnxQgzL9-65PrGaHSDR/tzu
 #EXTINF:-1 group-title="台湾",三立綜合台 (4GTV 720P)
