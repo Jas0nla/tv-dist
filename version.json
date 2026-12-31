@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/Jas0nla/tv-dist/releases/download/v2.2.5/kubbtv-2-3-6-noads-v2.2.5.apk","md5":"4913b6ec4f45b2dc060c1d8d43e0484a","notes":"2.2.5：清晰度恢复原版（1080P 锁定），默认播放 720P；登录页新增「保存登录」，令牌到期自动重新登录，不用再手动输密码","versionCode":9,"versionName":"2.2.5"}
+{"apkUrl":"https://github.com/Jas0nla/tv-dist/releases/download/v2.2.6/kubbtv-2-3-6-noads-v2.2.6.apk","md5":"c9c62b57b8a53293b6521252730bb2cf","notes":"2.2.6：紧急修复 2.2.5 默认清晰度选档异常（默认跑偏、个别视频卡加载），默认选档恢复原版行为；「保存登录」保留，令牌到期自动重新登录","versionCode":10,"versionName":"2.2.6"}
