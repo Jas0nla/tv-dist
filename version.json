@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/Jas0nla/tv-dist/releases/download/v2.2.6/kubbtv-2-3-6-noads-v2.2.6.apk","md5":"c9c62b57b8a53293b6521252730bb2cf","notes":"2.2.6：紧急修复 2.2.5 默认清晰度选档异常（默认跑偏、个别视频卡加载），默认选档恢复原版行为；「保存登录」保留，令牌到期自动重新登录","versionCode":10,"versionName":"2.2.6"}
+{"apkUrl":"https://github.com/Jas0nla/tv-dist/releases/download/v2.2.7/kubbtv-2-3-6-noads-v2.2.7.apk","md5":"d2ba426fe36f5f3d2b28abb9d19ff36d","notes":"2.2.7：倍速面板快捷调速——全屏播放按「上」直达倍速面板；面板内左右移动焦点即调速、不用按确定、调速不关面板，可来回调试听；倍速新增 1.75 档（0.5/0.75/1.0/1.25/1.5/1.75/2.0）","versionCode":11,"versionName":"2.2.7"}
